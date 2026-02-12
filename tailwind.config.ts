@@ -47,6 +47,18 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        child: {
+          DEFAULT: "hsl(var(--child))",
+          foreground: "hsl(var(--child-foreground))",
+        },
+        teen: {
+          DEFAULT: "hsl(var(--teen))",
+          foreground: "hsl(var(--teen-foreground))",
+        },
+        adult: {
+          DEFAULT: "hsl(var(--adult))",
+          foreground: "hsl(var(--adult-foreground))",
+        },
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",
